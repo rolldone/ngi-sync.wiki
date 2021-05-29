@@ -20,6 +20,4 @@ Then follow the instruction:
 
 ![Create sync-config.json](https://i.ibb.co/zhynfbg/gggg.png)
 
-and you get the sync-config.json on your project folder. Next step is create direct access note to server.
-
-## Direct access note
+and you get the sync-config.json on your project folder. Next step is create direct access note to server link.
